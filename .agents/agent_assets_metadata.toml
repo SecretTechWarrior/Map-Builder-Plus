@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "369pRYpbiVNEWvibEFH2M"
+uri = "file://artifacts/shadow-map/public/shadow-map-village.glb"
+type = "unspecified"
+title = "Shadow Map Village — shadow-map-village.glb"
